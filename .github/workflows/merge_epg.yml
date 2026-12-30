@@ -19,10 +19,10 @@ jobs:
           H2="https://open-epg.com"
           
           # 1. Stiahnutie vsetkych 4 suborov
-          curl -A "Mozilla/5.0" -L -s "https://${H1}/epgshare01/epg_ripper_SK1.xml.gz" -o sk1.xml.gz
-          curl -A "Mozilla/5.0" -L -s "https://${H1}/epgshare01/epg_ripper_CZ1.xml.gz" -o cz1.xml.gz
-          curl -A "Mozilla/5.0" -L -s "${H2}/files/slovakia.xml.gz" -o open_sk.xml.gz
-          curl -A "Mozilla/5.0" -L -s "${H2}/files/czech.xml.gz" -o open_cz.xml.gz
+          curl -A "Mozilla/5.0" -L -s --connect-timeout 10 --max-time 25 "https://${H1}/epgshare01/epg_ripper_SK1.xml.gz" -o sk1.xml.gz
+          curl -A "Mozilla/5.0" -L -s --connect-timeout 10 --max-time 25 "https://${H1}/epgshare01/epg_ripper_CZ1.xml.gz" -o cz1.xml.gz
+          curl -A "Mozilla/5.0" -L -s --connect-timeout 10 --max-time 25 "${H2}/files/slovakia.xml.gz" -o open_sk.xml.gz
+          curl -A "Mozilla/5.0" -L -s --connect-timeout 10 --max-time 25 "${H2}/files/czech.xml.gz" -o open_cz.xml.gz
           
           # 2. Rozbalenie (ignoruje chybu ak niektory subor docasne zlyha)
           gunzip -f *.gz || true
