@@ -43,7 +43,7 @@ Film+.cz
 Filmbox+.one.cz
 Filmbox+.emotion.cz
 Filmbox+.hits.cz
-Filmbox+.love&amp;crime.cz
+Filmbox.Stars.HD.sk
 Filmbox+.comedy.cz
 JOJ.Cinema.HD.sk
 Nova.Cinema.cz
@@ -56,7 +56,7 @@ AXN.cz
 AXN.White.cz
 AXN.Black.cz
 Spektrum.Home.cz
-National.Geographic.HD.cz
+NGC.HD.sk
 National.Geographic.Wild.cz
 Spektrum.cz
 Love.Nature.cz
@@ -89,8 +89,8 @@ Nova.Sport.5.cz
 Nova.Sport.6.cz
 Canal.plus.Sport.CZ.cz
 Canal.plus.Sport.2.cz
-Sport1.HD.sk
-Sport2.HD.sk
+Sport1.cz
+Sport2.cz
 Kanal.1.cz
 Kanal1.Sport.cz
 Kanal1.Xtra.cz
@@ -98,7 +98,7 @@ Kanal1.Xtra.cz
 Golf.Channel.cz
 Auto.Motor.Sport.HD.sk
 JOJKO.cz
-RiK.HD.sk
+Rik.TV.cz
 Jim.Jam.cz
 Minimax.cz
 Lala.TV.cz
@@ -107,7 +107,7 @@ Cartoonito.cz
 Nickelodeon.cz
 Nick.Jr..cz
 Nicktoons.cz
-RTVS.24.cz
+:24.HD.sk
 JOJ.24.HD.sk
 TA3.HD.sk
 ČT24.cz
