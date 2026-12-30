@@ -91,6 +91,7 @@ Canal.plus.Sport.CZ.cz
 Canal.plus.Sport.2.cz
 Sport1.HD.sk
 Sport2.HD.sk
+Kanal.1.cz
 Kanal1.Sport.cz
 Kanal1.Xtra.cz
 ČT.sport.cz
